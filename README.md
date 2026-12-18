@@ -26,8 +26,8 @@ Next.js (App Router, статический экспорт) + Three.js.
 
 ```bash
 npm install
-npm run dev      # http://localhost:3000
-npm run build    # статический сайт в папке out/
+npm run dev      
+npm run build    
 ```
 
 Деплой на GitHub Pages идёт автоматически через `.github/workflows/pages.yml` при пуше в `main`.
